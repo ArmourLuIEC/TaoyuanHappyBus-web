@@ -21,7 +21,30 @@
       <span class="brand-symbol" aria-hidden="true"><i data-lucide="bus-front"></i></span>
       <div class="brand-copy">
         <h1>桃小巴 / 幸福巴士</h1>
-        <p class="data-update" title="官方資料快照更新日期（臺灣時間）">資料更新：<time id="data-updated">日期不明</time><span>（臺灣時間）</span></p>
+        <details id="recent-route-updates" class="route-updates">
+          <summary class="data-update" title="點擊查看最近路線異動（臺灣時間）">資料更新：<time id="data-updated">日期不明</time><span>（臺灣時間）</span><i data-lucide="chevron-down" aria-hidden="true"></i></summary>
+          <div class="route-updates-panel" role="region" aria-label="路線異動詳情" tabindex="0">
+            <h3><time datetime="2026-12-03">2026/12/03</time> 路線異動 <span class="route-update-count">9 條</span></h3>
+            <p>與 <time datetime="2026-12-02">2026/12/02</time> 的官方快照相比</p>
+            <dl>
+              <dt>桃園區公所站點座標</dt>
+              <dd class="route-update-links">
+                <button type="button" data-route-id="227" aria-label="查看 227 路線與站點">227</button>
+                <button type="button" data-route-id="2272" aria-label="查看 227A 路線與站點">227A</button>
+                <button type="button" data-route-id="7100" aria-label="查看 T100A 路線與站點">T100A</button>
+                <button type="button" data-route-id="7101" aria-label="查看 T101 路線與站點">T101</button>
+                <button type="button" data-route-id="1020" aria-label="查看 T102 路線與站點">T102</button>
+                <button type="button" data-route-id="1030" aria-label="查看 T103 路線與站點">T103</button>
+                <button type="button" data-route-id="1040" aria-label="查看 T104 路線與站點">T104</button>
+                <button type="button" data-route-id="1050" aria-label="查看 T105 路線與站點">T105</button>
+              </dd>
+              <dt>返程道路形狀</dt>
+              <dd class="route-update-links">
+                <button type="button" data-route-id="7304" aria-label="查看 T304 路線與站點">T304</button>
+              </dd>
+            </dl>
+          </div>
+        </details>
       </div>
     </div>
     <div class="map-topbar">

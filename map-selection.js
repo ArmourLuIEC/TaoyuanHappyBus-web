@@ -24,13 +24,14 @@
           break;
         }
         next = selectRoute(state, action.routeId, action.defaultDirection);
-        if (action.source === 'popup' || action.source === 'path') next.view = 'stops';
+        if (action.source === 'popup' || action.source === 'path' || action.source === 'update') next.view = 'stops';
         if (action.source === 'popup' && action.key) {
           next.direction = action.direction || next.direction;
           next.stopKey = action.key;
           effects.revealStop = { key: action.key, direction: action.direction, sequence: action.sequence };
         }
-        effects.fit = action.source === 'list';
+        effects.fit = action.source === 'list' || action.source === 'update';
+        if (action.source === 'update') effects.cancelSearch = true;
         break;
       case 'station': {
         const changed = state.activeId !== action.routeId;

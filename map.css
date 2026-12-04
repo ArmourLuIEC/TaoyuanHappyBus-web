@@ -27,7 +27,22 @@ button, a { color: inherit; }
 .brand-symbol { width: 28px; height: 28px; display: grid; place-items: center; background: var(--green); color: white; border-radius: 6px; }
 .brand-symbol svg { width: 18px; height: 18px; }
 h1 { margin: 0; font-size: 18px; font-weight: 700; line-height: 1.3; }
-.data-update { margin: 0; color: var(--muted); font-size: 10px; line-height: 1.2; white-space: nowrap; }
+.data-update { display: inline-flex; align-items: center; margin: 0; color: var(--muted); font-size: 10px; line-height: 1.2; white-space: nowrap; cursor: pointer; list-style: none; text-decoration: underline; text-underline-offset: 2px; }
+.data-update::-webkit-details-marker { display: none; }
+.data-update svg { width: 11px; height: 11px; margin-left: 3px; }
+.route-updates[open] .data-update svg { transform: rotate(180deg); }
+.route-updates-panel { position: absolute; z-index: 910; top: calc(100% + 5px); left: 18px; width: 300px; max-width: calc(100vw - 24px); max-height: calc(100vh - var(--header-height) - 16px); max-height: calc(100dvh - var(--header-height) - 16px); overflow: auto; padding: 12px; border: 1px solid var(--border); border-radius: 5px; background: var(--paper); box-shadow: 0 4px 14px #25372f24; }
+.route-updates-panel:focus-visible { outline: 2px solid var(--green); outline-offset: -2px; }
+.route-updates-panel h3 { margin: 0; font-size: 13px; }
+.route-update-count { color: var(--green); font-size: 12px; }
+.route-updates-panel p { margin: 5px 0 10px; color: var(--muted); font-size: 12px; }
+.route-updates-panel dl { margin: 0; font-size: 12px; line-height: 1.6; }
+.route-updates-panel dt { font-weight: 600; }
+.route-updates-panel dd { margin: 2px 0 8px; overflow-wrap: anywhere; }
+.route-updates-panel dd:last-child { margin-bottom: 0; }
+.route-update-links { display: flex; flex-wrap: wrap; gap: 5px; }
+.route-update-links button { min-height: 30px; padding: 3px 7px; border: 1px solid var(--border); border-radius: 4px; background: var(--paper); color: var(--green); font-size: 12px; font-weight: 600; }
+.route-update-links button:hover { border-color: var(--green); background: var(--green-soft); }
 .selection-actions { display: flex; align-items: center; gap: 7px; flex-shrink: 0; }
 .icon-button { width: 34px; height: 34px; flex: 0 0 34px; display: inline-grid; place-items: center; padding: 0; border: 1px solid transparent; border-radius: 5px; background: transparent; text-decoration: none; }
 .icon-button svg { width: 18px; height: 18px; stroke-width: 1.8; }
@@ -137,6 +152,7 @@ select { min-width: 0; flex: 1; height: 35px; padding: 0 8px; border: 1px solid 
 @media (max-width: 1000px) {
   :root { --header-height: 80px; }
   .app-header { align-items: flex-start; padding: 0 12px; gap: 8px; }
+  .route-updates-panel { left: 12px; }
   .brand { height: 40px; }
   .map-topbar { display: contents; }
   .selection-copy { align-self: flex-start; display: flex; flex-direction: column; justify-content: center; height: 40px; max-width: calc(100% - 340px); }
@@ -182,6 +198,7 @@ select { min-width: 0; flex: 1; height: 35px; padding: 0 8px; border: 1px solid 
 @media (max-width: 500px) {
   .app-header:has(.selection-copy:not([hidden])) .brand h1 { display: none; }
   .data-update span { display: none; }
+  .app-header:has(.selection-copy:not([hidden])) .data-update svg { display: none; }
   .selection-copy { max-width: calc(100% - 115px); }
 }
 @media (max-width: 340px) {

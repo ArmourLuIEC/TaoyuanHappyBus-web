@@ -289,7 +289,8 @@
     const result = selection.transition(state, route ? { ...action, defaultDirection: defaultDirectionFor(route) } : action);
     state = result.state;
     const { effects } = result;
-    const openingSidebar = Boolean(effects.revealStop && element('sidebar').inert);
+    if (effects.cancelSearch) clearTimeout(searchTimer);
+    const openingSidebar = Boolean((effects.revealStop || action.source === 'update') && element('sidebar').inert);
     if (effects.revealStop) {
       const center = map.getCenter();
       const zoom = map.getZoom();
@@ -298,8 +299,11 @@
       map.closePopup();
       if (openingSidebar) setSidebarCollapsed(false);
     }
+    else if (action.source === 'update' && openingSidebar) setSidebarCollapsed(false);
+    const deferFit = action.source === 'update' && openingSidebar && !globalThis.matchMedia('(prefers-reduced-motion: reduce)').matches;
     if (effects.render !== 'none') renderSidebar();
-    if (effects.render === 'all') renderMap(effects.fit, action.type === 'districts' || action.type === 'route');
+    if (effects.render === 'all') renderMap(effects.fit && !deferFit, action.type === 'districts' || action.type === 'route');
+    if (deferFit) revealTimer = setTimeout(() => fitMarkers(true), 300);
     if (effects.revealStop) {
       const revealStop = () => {
         const route = selectedRoute();
@@ -346,6 +350,15 @@
     const button = event.target.closest('[data-route-id]');
     if (button) dispatch({ type: 'route', routeId: button.dataset.routeId, source: 'list' });
   });
+  element('recent-route-updates').addEventListener('click', (event) => {
+    const button = event.target.closest('button[data-route-id]');
+    if (!button) return;
+    const routeId = button.dataset.routeId;
+    if (!routesById.has(routeId)) throw new Error(`Unknown route in update notice: ${routeId}`);
+    element('recent-route-updates').open = false;
+    dispatch({ type: 'route', routeId, source: 'update' });
+    element('stops-tab').focus();
+  });
   element('stop-list').addEventListener('click', (event) => {
     const button = event.target.closest('[data-stop-index]');
     if (!button || button.disabled) return;
@@ -374,15 +387,18 @@
     dispatch({ type: 'districts', districts });
   });
   element('clear-districts').addEventListener('click', () => dispatch({ type: 'districts', districts: [] }));
-  document.addEventListener('click', (event) => {
-    if (!element('district-picker').contains(event.target)) element('district-picker').open = false;
-  });
-  element('district-picker').addEventListener('keydown', (event) => {
-    if (event.key === 'Escape' && element('district-picker').open) {
-      element('district-picker').open = false;
-      element('district-picker').querySelector('summary').focus();
-    }
-  });
+  for (const id of ['district-picker', 'recent-route-updates']) {
+    const picker = element(id);
+    document.addEventListener('click', (event) => {
+      if (!picker.contains(event.target)) picker.open = false;
+    });
+    picker.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && picker.open) {
+        picker.open = false;
+        picker.querySelector('summary').focus();
+      }
+    });
+  }
   for (const operator of operators) {
     const option = create('option', '', operator);
     option.value = operator;
