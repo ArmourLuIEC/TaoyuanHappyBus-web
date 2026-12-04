@@ -11,7 +11,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/50272",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/50272/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -28,7 +28,7 @@
       "unmatchedOriginalStops": 3,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 88
       },
       "stopCount": 92
@@ -43,7 +43,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/5120",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/5120/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -55,7 +55,7 @@
       "unmatchedOriginalStops": 4,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 28
       },
       "stopCount": 32
@@ -70,7 +70,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/5121",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/5121/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -82,7 +82,7 @@
       "unmatchedOriginalStops": 0,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 4
       },
       "stopCount": 4
@@ -97,7 +97,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/5162",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/5162/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -109,7 +109,7 @@
       "unmatchedOriginalStops": 1,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 82
       },
       "stopCount": 83
@@ -124,7 +124,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/57120",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/57120/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -136,7 +136,7 @@
       "unmatchedOriginalStops": 1,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 58
       },
       "stopCount": 58
@@ -151,7 +151,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/9010",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/9010/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -163,7 +163,7 @@
       "unmatchedOriginalStops": 6,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 64
       },
       "stopCount": 70
@@ -178,7 +178,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/9018",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/9018/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -190,7 +190,7 @@
       "unmatchedOriginalStops": 9,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 53
       },
       "stopCount": 63
@@ -205,7 +205,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/9060",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/9060/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -217,7 +217,7 @@
       "unmatchedOriginalStops": 8,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 68
       },
       "stopCount": 76
@@ -232,7 +232,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/227",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/227/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -244,7 +244,7 @@
       "unmatchedOriginalStops": 3,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 49
       },
       "stopCount": 52
@@ -259,7 +259,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/2272",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/2272/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -271,7 +271,7 @@
       "unmatchedOriginalStops": 3,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 50
       },
       "stopCount": 53
@@ -286,7 +286,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/50273",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/50273/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -303,7 +303,7 @@
       "unmatchedOriginalStops": 5,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 96
       },
       "stopCount": 102
@@ -318,7 +318,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/5028",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/5028/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -330,7 +330,7 @@
       "unmatchedOriginalStops": 3,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 51
       },
       "stopCount": 54
@@ -345,7 +345,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/50311",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/50311/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -357,7 +357,7 @@
       "unmatchedOriginalStops": 27,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 27
       },
       "stopCount": 54
@@ -372,7 +372,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/5083",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/5083/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -384,7 +384,7 @@
       "unmatchedOriginalStops": 0,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 35
       },
       "stopCount": 35
@@ -399,7 +399,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/5084",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/5084/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -411,7 +411,7 @@
       "unmatchedOriginalStops": 27,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 27
       },
       "stopCount": 54
@@ -426,7 +426,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/5085",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/5085/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -438,7 +438,7 @@
       "unmatchedOriginalStops": 2,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 38
       },
       "stopCount": 40
@@ -453,7 +453,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/5097",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/5097/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -465,7 +465,7 @@
       "unmatchedOriginalStops": 0,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 46
       },
       "stopCount": 46
@@ -480,7 +480,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/7100",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/7100/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -492,7 +492,7 @@
       "unmatchedOriginalStops": 15,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 41
       },
       "stopCount": 56
@@ -507,7 +507,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/51150",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/51150/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -519,7 +519,7 @@
       "unmatchedOriginalStops": 4,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 69
       },
       "stopCount": 76
@@ -534,7 +534,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/51170",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/51170/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -546,7 +546,7 @@
       "unmatchedOriginalStops": 8,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 65
       },
       "stopCount": 76
@@ -561,7 +561,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/51210",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/51210/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -573,7 +573,7 @@
       "unmatchedOriginalStops": 11,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 66
       },
       "stopCount": 77
@@ -588,7 +588,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/3",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/3/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -600,7 +600,7 @@
       "unmatchedOriginalStops": 0,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 28
       },
       "stopCount": 28
@@ -615,7 +615,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/7",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/7/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -627,7 +627,7 @@
       "unmatchedOriginalStops": 0,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 9
       },
       "stopCount": 9
@@ -642,7 +642,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/8",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/8/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -654,7 +654,7 @@
       "unmatchedOriginalStops": 0,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 9
       },
       "stopCount": 9
@@ -669,7 +669,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/4",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/4/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -686,7 +686,7 @@
       "unmatchedOriginalStops": 9,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 10
       },
       "stopCount": 86
@@ -701,7 +701,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/5",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/5/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -718,7 +718,7 @@
       "unmatchedOriginalStops": 3,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 1
       },
       "stopCount": 62
@@ -733,7 +733,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/7801",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/7801/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -750,7 +750,7 @@
       "unmatchedOriginalStops": 12,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 58
       },
       "stopCount": 132
@@ -765,7 +765,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/2",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/2/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -777,7 +777,7 @@
       "unmatchedOriginalStops": 1,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 19
       },
       "stopCount": 20
@@ -792,7 +792,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/56520",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/56520/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -804,7 +804,7 @@
       "unmatchedOriginalStops": 0,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 40
       },
       "stopCount": 40
@@ -819,7 +819,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/7600",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/7600/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -831,7 +831,7 @@
       "unmatchedOriginalStops": 4,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 18
       },
       "stopCount": 22
@@ -846,7 +846,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/7601",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/7601/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -858,7 +858,7 @@
       "unmatchedOriginalStops": 5,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 43
       },
       "stopCount": 48
@@ -873,7 +873,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/7602",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/7602/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -885,7 +885,7 @@
       "unmatchedOriginalStops": 1,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 28
       },
       "stopCount": 29
@@ -900,7 +900,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/7520",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/7520/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -912,7 +912,7 @@
       "unmatchedOriginalStops": 4,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 36
       },
       "stopCount": 40
@@ -927,7 +927,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/7603",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/7603/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -939,7 +939,7 @@
       "unmatchedOriginalStops": 0,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 20
       },
       "stopCount": 50
@@ -954,7 +954,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/220",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/220/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -966,7 +966,7 @@
       "unmatchedOriginalStops": 8,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 16
       },
       "stopCount": 24
@@ -981,7 +981,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/221",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/221/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -993,7 +993,7 @@
       "unmatchedOriginalStops": 18,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 17
       },
       "stopCount": 36
@@ -1008,7 +1008,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/1030",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/1030/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -1020,7 +1020,7 @@
       "unmatchedOriginalStops": 3,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 81
       },
       "stopCount": 84
@@ -1035,7 +1035,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/1040",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/1040/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -1047,7 +1047,7 @@
       "unmatchedOriginalStops": 11,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 70
       },
       "stopCount": 81
@@ -1062,7 +1062,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/7101",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/7101/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -1074,7 +1074,7 @@
       "unmatchedOriginalStops": 2,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 23
       },
       "stopCount": 25
@@ -1089,7 +1089,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/7201",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/7201/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -1101,7 +1101,7 @@
       "unmatchedOriginalStops": 0,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 17
       },
       "stopCount": 17
@@ -1116,7 +1116,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/7202",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/7202/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -1128,7 +1128,7 @@
       "unmatchedOriginalStops": 0,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 22
       },
       "stopCount": 22
@@ -1143,7 +1143,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/7203",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/7203/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -1155,7 +1155,7 @@
       "unmatchedOriginalStops": 0,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 22
       },
       "stopCount": 22
@@ -1170,7 +1170,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/7204",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/7204/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -1182,7 +1182,7 @@
       "unmatchedOriginalStops": 0,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 24
       },
       "stopCount": 24
@@ -1197,7 +1197,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/7222",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/7222/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -1209,7 +1209,7 @@
       "unmatchedOriginalStops": 0,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 19
       },
       "stopCount": 19
@@ -1224,7 +1224,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/7223",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/7223/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -1236,7 +1236,7 @@
       "unmatchedOriginalStops": 3,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 20
       },
       "stopCount": 31
@@ -1251,7 +1251,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/7224",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/7224/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -1263,7 +1263,7 @@
       "unmatchedOriginalStops": 10,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 37
       },
       "stopCount": 47
@@ -1278,7 +1278,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/1020",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/1020/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -1290,7 +1290,7 @@
       "unmatchedOriginalStops": 5,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 28
       },
       "stopCount": 33
@@ -1305,7 +1305,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/1050",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/1050/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -1317,7 +1317,7 @@
       "unmatchedOriginalStops": 1,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 25
       },
       "stopCount": 26
@@ -1332,7 +1332,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/7120",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/7120/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -1344,7 +1344,7 @@
       "unmatchedOriginalStops": 0,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 27
       },
       "stopCount": 27
@@ -1359,7 +1359,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/1210",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/1210/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -1371,7 +1371,7 @@
       "unmatchedOriginalStops": 0,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 21
       },
       "stopCount": 21
@@ -1386,7 +1386,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/7122",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/7122/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -1403,7 +1403,7 @@
       "unmatchedOriginalStops": 3,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 11
       },
       "stopCount": 15
@@ -1418,7 +1418,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/7123",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/7123/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -1430,7 +1430,7 @@
       "unmatchedOriginalStops": 1,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 20
       },
       "stopCount": 21
@@ -1445,7 +1445,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/7300",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/7300/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -1457,7 +1457,7 @@
       "unmatchedOriginalStops": 0,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 0
       },
       "stopCount": 37
@@ -1472,7 +1472,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/7301",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/7301/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -1484,7 +1484,7 @@
       "unmatchedOriginalStops": 1,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 14
       },
       "stopCount": 15
@@ -1499,7 +1499,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/7302",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/7302/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -1511,7 +1511,7 @@
       "unmatchedOriginalStops": 0,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 0
       },
       "stopCount": 12
@@ -1526,7 +1526,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/7303",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/7303/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -1538,7 +1538,7 @@
       "unmatchedOriginalStops": 0,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 0
       },
       "stopCount": 45
@@ -1553,7 +1553,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/7304",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/7304/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -1565,7 +1565,7 @@
       "unmatchedOriginalStops": 0,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 0
       },
       "stopCount": 32
@@ -1580,7 +1580,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/7320",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/7320/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -1592,7 +1592,7 @@
       "unmatchedOriginalStops": 1,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 43
       },
       "stopCount": 44
@@ -1607,7 +1607,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/7321",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/7321/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -1619,7 +1619,7 @@
       "unmatchedOriginalStops": 1,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 29
       },
       "stopCount": 34
@@ -1634,7 +1634,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/7322",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/7322/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -1646,7 +1646,7 @@
       "unmatchedOriginalStops": 0,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 8
       },
       "stopCount": 10
@@ -1661,7 +1661,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/7621",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/7621/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -1673,7 +1673,7 @@
       "unmatchedOriginalStops": 2,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 32
       },
       "stopCount": 34
@@ -1688,7 +1688,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/7622",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/7622/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -1700,7 +1700,7 @@
       "unmatchedOriginalStops": 0,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 34
       },
       "stopCount": 34
@@ -1715,7 +1715,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/7623",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/7623/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -1727,7 +1727,7 @@
       "unmatchedOriginalStops": 4,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 32
       },
       "stopCount": 36
@@ -1742,7 +1742,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/7624",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/7624/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -1754,7 +1754,7 @@
       "unmatchedOriginalStops": 2,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 16
       },
       "stopCount": 18
@@ -1769,7 +1769,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/7625",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/7625/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -1781,7 +1781,7 @@
       "unmatchedOriginalStops": 6,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 48
       },
       "stopCount": 54
@@ -1796,7 +1796,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/7804",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/7804/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -1808,7 +1808,7 @@
       "unmatchedOriginalStops": 0,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 16
       },
       "stopCount": 16
@@ -1823,7 +1823,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/7805",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/7805/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -1835,7 +1835,7 @@
       "unmatchedOriginalStops": 0,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 22
       },
       "stopCount": 22
@@ -1850,7 +1850,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/7806",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/7806/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -1862,7 +1862,7 @@
       "unmatchedOriginalStops": 0,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 0
       },
       "stopCount": 18
@@ -1877,7 +1877,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/7087",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/7087/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -1889,7 +1889,7 @@
       "unmatchedOriginalStops": 0,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 0
       },
       "stopCount": 31
@@ -1904,7 +1904,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/50172",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/50172/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -1916,7 +1916,7 @@
       "unmatchedOriginalStops": 2,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 94
       },
       "stopCount": 96
@@ -1931,7 +1931,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/50813",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/50813/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -1943,7 +1943,7 @@
       "unmatchedOriginalStops": 2,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 43
       },
       "stopCount": 45
@@ -1958,7 +1958,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/50901",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/50901/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -1970,7 +1970,7 @@
       "unmatchedOriginalStops": 6,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 69
       },
       "stopCount": 75
@@ -1985,7 +1985,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/5106",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/5106/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -1997,7 +1997,7 @@
       "unmatchedOriginalStops": 4,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 92
       },
       "stopCount": 96
@@ -2012,7 +2012,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/51061",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/51061/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -2024,7 +2024,7 @@
       "unmatchedOriginalStops": 2,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 55
       },
       "stopCount": 57
@@ -2039,7 +2039,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/51062",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/51062/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -2051,7 +2051,7 @@
       "unmatchedOriginalStops": 8,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 51
       },
       "stopCount": 59
@@ -2066,7 +2066,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/7200",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/7200/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -2078,7 +2078,7 @@
       "unmatchedOriginalStops": 4,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 2
       },
       "stopCount": 6
@@ -2093,7 +2093,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/5127",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/5127/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -2105,7 +2105,7 @@
       "unmatchedOriginalStops": 4,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 28
       },
       "stopCount": 32
@@ -2120,7 +2120,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/5130",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/5130/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -2132,7 +2132,7 @@
       "unmatchedOriginalStops": 7,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 57
       },
       "stopCount": 64
@@ -2147,7 +2147,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/5150",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/5150/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -2159,7 +2159,7 @@
       "unmatchedOriginalStops": 10,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 20
       },
       "stopCount": 32
@@ -2174,7 +2174,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/5160",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/5160/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -2186,7 +2186,7 @@
       "unmatchedOriginalStops": 2,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 64
       },
       "stopCount": 66
@@ -2201,7 +2201,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/5161",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/5161/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -2213,7 +2213,7 @@
       "unmatchedOriginalStops": 2,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 92
       },
       "stopCount": 94
@@ -2228,7 +2228,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/5170",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/5170/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -2240,7 +2240,7 @@
       "unmatchedOriginalStops": 6,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 85
       },
       "stopCount": 91
@@ -2255,7 +2255,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/5171",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/5171/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -2267,7 +2267,7 @@
       "unmatchedOriginalStops": 6,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 91
       },
       "stopCount": 97
@@ -2282,7 +2282,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/5180",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/5180/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -2294,7 +2294,7 @@
       "unmatchedOriginalStops": 2,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 24
       },
       "stopCount": 27
@@ -2309,7 +2309,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/5190",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/5190/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -2321,7 +2321,7 @@
       "unmatchedOriginalStops": 5,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 117
       },
       "stopCount": 122
@@ -2336,7 +2336,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/5210",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/5210/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -2348,7 +2348,7 @@
       "unmatchedOriginalStops": 0,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 0
       },
       "stopCount": 99
@@ -2363,7 +2363,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/6200",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/6200/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -2375,7 +2375,7 @@
       "unmatchedOriginalStops": 7,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 57
       },
       "stopCount": 64
@@ -2390,7 +2390,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/8020",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/8020/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -2402,7 +2402,7 @@
       "unmatchedOriginalStops": 4,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 44
       },
       "stopCount": 48
@@ -2417,7 +2417,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/8030",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/8030/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -2429,7 +2429,7 @@
       "unmatchedOriginalStops": 1,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 11
       },
       "stopCount": 12
@@ -2444,7 +2444,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/8080",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/8080/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -2456,7 +2456,7 @@
       "unmatchedOriginalStops": 43,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 0
       },
       "stopCount": 43
@@ -2471,7 +2471,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/9020",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/9020/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -2483,7 +2483,7 @@
       "unmatchedOriginalStops": 7,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 81
       },
       "stopCount": 88
@@ -2498,7 +2498,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/9021",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/9021/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -2510,7 +2510,7 @@
       "unmatchedOriginalStops": 27,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 47
       },
       "stopCount": 74
@@ -2525,7 +2525,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/901",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/901/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -2537,7 +2537,7 @@
       "unmatchedOriginalStops": 31,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 55
       },
       "stopCount": 86
@@ -2552,7 +2552,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/9022",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/9022/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -2564,7 +2564,7 @@
       "unmatchedOriginalStops": 19,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 75
       },
       "stopCount": 94
@@ -2579,7 +2579,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/9023",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/9023/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -2591,7 +2591,7 @@
       "unmatchedOriginalStops": 15,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 65
       },
       "stopCount": 80
@@ -2606,7 +2606,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/9024",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/9024/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -2618,7 +2618,7 @@
       "unmatchedOriginalStops": 23,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 61
       },
       "stopCount": 84
@@ -2633,7 +2633,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/9027",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/9027/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -2645,7 +2645,7 @@
       "unmatchedOriginalStops": 17,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 17
       },
       "stopCount": 34
@@ -2660,7 +2660,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/9034",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/9034/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -2672,7 +2672,7 @@
       "unmatchedOriginalStops": 14,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 16
       },
       "stopCount": 30
@@ -2687,7 +2687,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/9035",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/9035/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -2699,7 +2699,7 @@
       "unmatchedOriginalStops": 13,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 13
       },
       "stopCount": 26
@@ -2714,7 +2714,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/9036",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/9036/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -2726,7 +2726,7 @@
       "unmatchedOriginalStops": 41,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 0
       },
       "stopCount": 41
@@ -2741,7 +2741,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/9037",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/9037/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -2753,7 +2753,7 @@
       "unmatchedOriginalStops": 14,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 23
       },
       "stopCount": 38
@@ -2768,7 +2768,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/9050",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/9050/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -2780,7 +2780,7 @@
       "unmatchedOriginalStops": 21,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 47
       },
       "stopCount": 68
@@ -2795,7 +2795,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/9051",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/9051/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -2807,7 +2807,7 @@
       "unmatchedOriginalStops": 23,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 10
       },
       "stopCount": 36
@@ -2822,7 +2822,7 @@
       "pdfStatus": "available",
       "sourceUrl": "https://ebus.tycg.gov.tw/ebus/driving-map/9070",
       "pdfSourceUrl": "https://ebus.tycg.gov.tw/cms/api/route/9070/stop-address.pdf",
-      "retrievedAt": "2026-12-02T16:06:08.2518153+08:00",
+      "retrievedAt": "2026-12-03T20:54:56.2916348+08:00",
       "status": "ready",
       "pendingPages": [],
       "warnings": [],
@@ -2834,7 +2834,7 @@
       "unmatchedOriginalStops": 9,
       "verification": {
         "method": "official-route",
-        "snapshotSha256": "3477D0566D6F0A6A60281CC6FDE2E2B139644B0B3D9554B3445B8CBCE493C648",
+        "snapshotSha256": "5D797BC9FDED3444615DACDA068776E6ABC0DAAAE8DE228B393F96ED666E1355",
         "matchedRows": 28
       },
       "stopCount": 36

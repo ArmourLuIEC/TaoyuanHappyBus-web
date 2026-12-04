@@ -1,5 +1,5 @@
 {
-    "retrievedAt":  "2026-12-02T16:06:08.2518153+08:00",
+    "retrievedAt":  "2026-12-03T20:54:56.2916348+08:00",
     "endpoint":  "https://ebus.tycg.gov.tw/ebus/graphql",
     "routes":  {
                    "7804":  {
@@ -9969,8 +9969,8 @@
                                                                    "node":  {
                                                                                 "id":  12964,
                                                                                 "name":  "桃園區公所",
-                                                                                "lat":  24.99457,
-                                                                                "lon":  121.30159
+                                                                                "lat":  24.99446945906611,
+                                                                                "lon":  121.30165918448903
                                                                             }
                                                                },
                                                                {
@@ -10209,8 +10209,8 @@
                                                                    "node":  {
                                                                                 "id":  12964,
                                                                                 "name":  "桃園區公所",
-                                                                                "lat":  24.99457,
-                                                                                "lon":  121.30159
+                                                                                "lat":  24.99446945906611,
+                                                                                "lon":  121.30165918448903
                                                                             }
                                                                }
                                                            ]
@@ -14679,8 +14679,8 @@
                                                                    "node":  {
                                                                                 "id":  13456,
                                                                                 "name":  "桃園區公所",
-                                                                                "lat":  24.994495,
-                                                                                "lon":  121.301597
+                                                                                "lat":  24.99446945906611,
+                                                                                "lon":  121.30165918448903
                                                                             }
                                                                },
                                                                {
@@ -23867,8 +23867,8 @@
                                                                    "node":  {
                                                                                 "id":  13358,
                                                                                 "name":  "桃園區公所",
-                                                                                "lat":  24.994495,
-                                                                                "lon":  121.301597
+                                                                                "lat":  24.99446945906611,
+                                                                                "lon":  121.30165918448903
                                                                             }
                                                                },
                                                                {
@@ -29287,8 +29287,8 @@
                                                                    "node":  {
                                                                                 "id":  12964,
                                                                                 "name":  "桃園區公所",
-                                                                                "lat":  24.99457,
-                                                                                "lon":  121.30159
+                                                                                "lat":  24.99446945906611,
+                                                                                "lon":  121.30165918448903
                                                                             }
                                                                },
                                                                {
@@ -30087,8 +30087,8 @@
                                                                    "node":  {
                                                                                 "id":  12964,
                                                                                 "name":  "桃園區公所",
-                                                                                "lat":  24.99457,
-                                                                                "lon":  121.30159
+                                                                                "lat":  24.99446945906611,
+                                                                                "lon":  121.30165918448903
                                                                             }
                                                                }
                                                            ]
@@ -35545,8 +35545,8 @@
                                                                   "node":  {
                                                                                "id":  13456,
                                                                                "name":  "桃園區公所",
-                                                                               "lat":  24.994495,
-                                                                               "lon":  121.301597
+                                                                               "lat":  24.99446945906611,
+                                                                               "lon":  121.30165918448903
                                                                            }
                                                               },
                                                               {
@@ -42177,8 +42177,8 @@
                                                                    "node":  {
                                                                                 "id":  12964,
                                                                                 "name":  "桃園區公所",
-                                                                                "lat":  24.99457,
-                                                                                "lon":  121.30159
+                                                                                "lat":  24.99446945906611,
+                                                                                "lon":  121.30165918448903
                                                                             }
                                                                },
                                                                {
@@ -43007,8 +43007,8 @@
                                                                    "node":  {
                                                                                 "id":  12964,
                                                                                 "name":  "桃園區公所",
-                                                                                "lat":  24.99457,
-                                                                                "lon":  121.30159
+                                                                                "lat":  24.99446945906611,
+                                                                                "lon":  121.30165918448903
                                                                             }
                                                                }
                                                            ]
@@ -43779,7 +43779,7 @@
                                 "destination":  "G13南竹中正北站",
                                 "routePoint":  {
                                                    "go":  "kp{wCguecVkKBmFHOIwBOmCr@??IFLTh@j@Ph@J~@@hAIvC]lF@?iBnWnKbAp@NXLl@b@rEtDjAf@xAf@p@\\nA~@z@`@n@PjAJ|E?xBAdBSxE_AnAc@nBw@rIyDz@Wb@Id@CzEk@nJ}@hDu@x@Wv@a@vHiFzByArAk@rMgEhAi@Uq@g@mDoDiUWw@KQ]_@oByAwBeD]e@a@e@sAiAuHcFyAqAQ_@Ko@K{AOeAUk@[i@i@q@e@e@gAnA",
-                                                   "back":  "_mywC_~fcVkCxC_F|FLL|EyFn@m@R_@pC_DVVh@p@^p@Pb@NfAPtBDRP^xApAtHbFrAhA`@d@jBpCh@x@nBxA\\^Vf@bC~NA?|@zFb@|CDN??DP?AgAj@yEzAEA@BsFfBwAl@?A?@aMlImAf@yBh@uAVyJ|@_Ff@c@HqAb@kJdEgBp@sA^qDp@eBRqGF??_AAmAI{Aq@{ByA{DaBqDoCyBuA}@QqJ{@`BwUd@kIDuBEiADq@Ei@DYJSPMXMxF?nGMbI?"
+                                                   "back":  "_mywC_~fcVkCxC_F|FLL|EyFn@m@R_@pC_DVVh@p@^p@Pb@NfAPtBDRP^xApAtHbFrAhA`@d@jBpCh@x@nBxA\\^Vf@bC~NA?|@zFb@|CDNDPgAh@yEzAwFhBwAl@aMlImAf@yBh@uAVyJ|@_Ff@c@HqAb@kJdEgBp@sA^qDp@eBRqGF??_AAmAI{Aq@{ByA{DaBqDoCyBuA}@QqJ{@`BwUd@kIDuBEiADq@Ei@DYJSPMXMxF?nGMbI?"
                                                },
                                 "stations":  {
                                                  "edges":  [
@@ -44123,8 +44123,8 @@
                                                                    "node":  {
                                                                                 "id":  13456,
                                                                                 "name":  "桃園區公所",
-                                                                                "lat":  24.994495,
-                                                                                "lon":  121.301597
+                                                                                "lat":  24.99446945906611,
+                                                                                "lon":  121.30165918448903
                                                                             }
                                                                },
                                                                {
@@ -44403,8 +44403,8 @@
                                                                    "node":  {
                                                                                 "id":  13456,
                                                                                 "name":  "桃園區公所",
-                                                                                "lat":  24.994495,
-                                                                                "lon":  121.301597
+                                                                                "lat":  24.99446945906611,
+                                                                                "lon":  121.30165918448903
                                                                             }
                                                                },
                                                                {
@@ -47577,8 +47577,8 @@
                                                                    "node":  {
                                                                                 "id":  13456,
                                                                                 "name":  "桃園區公所",
-                                                                                "lat":  24.994495,
-                                                                                "lon":  121.301597
+                                                                                "lat":  24.99446945906611,
+                                                                                "lon":  121.30165918448903
                                                                             }
                                                                },
                                                                {

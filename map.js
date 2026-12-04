@@ -9,6 +9,11 @@
     return;
   }
   const element = (id) => document.getElementById(id);
+  const snapshotDate = display.formatSnapshotDate(data.retrievedAt);
+  if (snapshotDate) {
+    element('data-updated').dateTime = new Date(data.retrievedAt).toISOString();
+    element('data-updated').textContent = snapshotDate;
+  }
   const format = new Intl.NumberFormat('zh-TW');
   const operators = [...new Set(data.routes.flatMap((route) => route.operators))];
   const routeContext = display.createRouteContext(data, roadData);

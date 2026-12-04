@@ -3,6 +3,14 @@
   const directions = ['outbound', 'inbound', 'unspecified'];
   const stationName = (text) => (text || '').normalize('NFKC').replace(/\s+/g, '').replace(/^(?:站距)?\d+\.\d+/, '');
 
+  function formatSnapshotDate(value) {
+    const timestamp = typeof value === 'string' ? Date.parse(value) : NaN;
+    if (!Number.isFinite(timestamp)) return null;
+    return new Intl.DateTimeFormat('zh-TW', {
+      timeZone: 'Asia/Taipei', year: 'numeric', month: '2-digit', day: '2-digit',
+    }).format(timestamp);
+  }
+
   function routePoints(route, official) {
     if (!official || !route.points.length || route.points.some((point) => point.direction !== 'unspecified')) return route.points;
     const available = ['outbound', 'inbound'].filter((direction) => official.stations[direction]?.length);
@@ -190,5 +198,5 @@
     };
   }
 
-  globalThis.BUS_ROUTE_DISPLAY = Object.freeze({ routePoints, linePlan, sequenceLabel, stationName, markerMode, createRouteContext });
+  globalThis.BUS_ROUTE_DISPLAY = Object.freeze({ routePoints, linePlan, sequenceLabel, stationName, markerMode, createRouteContext, formatSnapshotDate });
 })();
